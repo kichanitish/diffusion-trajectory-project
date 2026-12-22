@@ -1,0 +1,42 @@
+# Local Python environments and installed packages
+/dlproject/
+/.venv/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded datasets and model weights (regenerate locally)
+/data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+/checkpoints/*
+!/checkpoints/unet_train_log.csv
+!/checkpoints/dit_train_log.csv
+
+# Duplicate archives and temporary/smoke-test outputs
+*.zip
+*.tar
+*.tar.gz
+/results/smoke/
+/results/train_samples/*
+!/results/train_samples/unet_ep200.png
+!/results/train_samples/dit_ep200.png
+*.tmp
+*.log
+
+# Machine-specific settings and credentials
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
